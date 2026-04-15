@@ -1,0 +1,104 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(90deg, rgba(91, 95, 97, 1) 0%, rgba(59, 78, 143, 1) 45%, rgba(38, 74, 128, 1) 64%, rgba(55, 75, 106, 1) 81%, rgba(67, 71, 77, 1) 100%);
+    
+}
+
+header{
+    background: linear-gradient(90deg, rgba(91, 95, 97, 1) 0%, rgba(48, 61, 89, 1) 41%, rgba(67, 71, 77, 1) 100%);
+    color: rgb(161, 215, 240);
+    text-align: center;
+    padding: 30px;
+    margin: 10px;
+}
+
+nav{
+    background: linear-gradient(90deg, rgba(91, 95, 97, 1) 0%, rgba(48, 61, 89, 1) 41%, rgba(67, 71, 77, 1) 100%);
+    color: black;
+    text-align: center;
+    padding: 30px;
+    border: 1px solid;  
+    margin: 10px;
+}
+
+nav a{
+    color: rgb(136, 194, 221);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+}
+
+nav a:hover{
+    color: black;
+}
+
+section{
+    padding: 50px;
+    border: 3px solid;
+    color: black;
+    margin: 10px;
+}
+
+h2{
+    font: bold;
+    color: rgb(136, 194, 221);
+    text-align: center;
+}
+
+p{
+    text-align: center;
+}
+
+ul{
+    max-width: 400px;
+    margin: auto;
+
+}
+
+li{
+    padding: 5px;
+}
+
+#projects a {
+    margin: 10px;
+    padding: 10px 15px;
+    background: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;;
+}
+
+#projects a:hover {
+    background-color: black;
+}
+
+form{
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid;
+}
+
+input[type="submit"]{
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    background-color: gray;
+}
+
+footer{
+    color: black;
+    text-align: center;
+    padding: 15px;
+}
